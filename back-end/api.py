@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-import funcoes
+import funcao
 
 app = FastAPI(title="Gerenciador de Filmes")
 
@@ -15,7 +15,7 @@ def home():
 
 @app.get("/catalogo")
 def catalogo():
-    filmes = funcoes.listar_movies()
+    filmes = funcao.listar_movies()
     lista = []
     for filme in filmes:
         lista.append({
@@ -29,5 +29,5 @@ def catalogo():
 
 @app.post("/filmes")
 def adicionar_filme(titulo: str, genero: str, ano: int, avaliacao: float):
-    funcoes.criar_filme(titulo, genero, ano, avaliacao)
+    funcao.criar_filme(titulo, genero, ano, avaliacao)
     return {"mensagem": "Filme adicionado com sucesso!"}
