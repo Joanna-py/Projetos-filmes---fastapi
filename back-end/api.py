@@ -41,3 +41,13 @@ def atualizar_filme(id_filme: int, nova_avaliacao: float):
     else:
         return {"erro": "Filme não encontrado"}
     
+
+@app.delete("/filmes/{id_filme}")
+def deletar_filme(id_filme: int):
+    filme = funcao.buscar_movie(id_filme)
+    if filme:
+        funcao.deletar_filme(id_filme)
+        return {"mensagem": "Filme deletado com sucesso!"}
+    else:
+        return {"erro": "Filme não encontrado!"}
+    

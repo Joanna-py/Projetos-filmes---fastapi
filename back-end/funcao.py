@@ -83,7 +83,6 @@ def deletar_filme(id_filme):
                 cursor.close()
                 conexao.close()
 
-deletar_filme(6)
 
 
 def buscar_movie(id_filme):
@@ -101,4 +100,3 @@ def buscar_movie(id_filme):
             cursor.close()
             conexao.close()
 
-            
