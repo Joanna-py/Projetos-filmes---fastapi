@@ -86,7 +86,7 @@ def deletar_filme(id_filme):
 deletar_filme(6)
 
 
-def buscar_filme(id_filme):
+def buscar_movie(id_filme):
     conexao, cursor = conectar()
     if conexao:
         try:
@@ -100,3 +100,5 @@ def buscar_filme(id_filme):
         finally:
             cursor.close()
             conexao.close()
+
+            
